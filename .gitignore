@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local data and environment files
+.env
+.env.*
+!.env.example
+*scholera-qa-candidate-files*.zip
+api_calls.jsonl
+candidate_files/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

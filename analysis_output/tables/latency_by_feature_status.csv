@@ -1,0 +1,10 @@
+feature,status,count,min,median,max
+assistant,ok,211,440,1608.0,5123
+grading,error_500,43,28035,29542.0,30997
+grading,ok,834,3024,5888.5,8989
+grading,timeout,29,28189,29913.0,30947
+quiz_generation,error_500,6,28259,28991.5,29476
+quiz_generation,ok,104,9069,12310.5,15895
+quiz_generation,timeout,6,28090,29459.5,30802
+title_suggest,ok,1303,90,176.0,260
+tutor,ok,1284,400,2693.5,5200

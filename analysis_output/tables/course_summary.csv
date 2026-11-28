@@ -1,0 +1,4 @@
+course_id,requests,failed,total_tokens,pro_requests,pro_fail_rate_pct
+c_ch201,1734,54,5329186,667,8.1
+c_cs310,1140,26,2595741,270,9.63
+c_ma140,946,4,1423205,85,4.71

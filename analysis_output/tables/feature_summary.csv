@@ -1,0 +1,6 @@
+feature,requests,ok,users,courses,model,lat_mean,lat_median,lat_p90,lat_p95,lat_max,prompt_tokens,completion_tokens,failed,fail_rate_pct,share_requests_pct,total_tokens,share_tokens_pct
+title_suggest,1303,1303,4,3,gemini-2.5-flash,175.0,176.0,242.0,252.0,260,163278,15488,0,0.0,34.11,178766,1.91
+tutor,1284,1284,60,3,gemini-2.5-flash,2733.0,2694.0,4682.0,4911.0,5200,1980867,386939,0,0.0,33.61,2367806,25.33
+grading,906,834,4,3,gemini-2.5-pro,7819.0,6167.0,8858.0,29338.0,30997,5204124,355992,72,7.95,23.72,5560116,59.48
+assistant,211,211,5,3,gemini-2.5-flash,2240.0,1608.0,4465.0,4776.0,5123,371336,98562,0,0.0,5.52,469898,5.03
+quiz_generation,116,104,4,3,gemini-2.5-pro,14048.0,12644.0,21992.0,29078.0,30802,475349,296197,12,10.34,3.04,771546,8.25
